@@ -7,9 +7,9 @@
   </p>
 
   <p>
-    <a href="https://github.com/Bintz-debug/BintzSRT-Release"><strong>⬇️ Download APK Terbaru</strong></a>
+    <a href="https://github.com/Bintz-debug/BintzSRT-Release/releases"><strong>⬇️ Download APK Terbaru</strong></a>
     &nbsp;•&nbsp;
-    <a href="https://github.com/Bintz-debug/BintzSRT-Release">Semua Versi</a>
+    <a href="https://github.com/Bintz-debug/BintzSRT-Release/releases">Semua Versi</a>
     &nbsp;•&nbsp;
     <a href="https://github.comBintz-debug">Laporkan Bug</a>
   </p>
@@ -33,7 +33,7 @@
 
 ## 📥 Cara Instalasi
 
-1. Klik tautan **[Download APK Terbaru](https://github.com/Bintz-debug/BintzSRT-Release)** di atas atau buka menu **Releases** di sisi kanan halaman ini.
+1. Klik tautan **[Download APK Terbaru](https://github.com/Bintz-debug/BintzSRT-Release/releases)** di atas atau buka menu **Releases** di sisi kanan halaman ini.
 2. Pada bagian **Assets** di rilis paling atas, unduh file **`.apk`** yang tersedia.
 3. Buka file APK yang sudah diunduh di perangkat Android Anda.
 4. Jika muncul peringatan keamanan, pilih **Setelan (Settings)** > aktifkan **Izinkan dari sumber ini (Allow from this source)**.

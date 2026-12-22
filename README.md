@@ -54,7 +54,7 @@
 
 ## 💬 Laporan Bug & Masukan
 
-Menemukan kendala saat menggunakan aplikasi atau punya ide fitur baru? Silakan buat laporan melalui tab **[Issues](https://github.com/Bintz-debug)** di repositori ini.
+Menemukan kendala saat menggunakan aplikasi atau punya ide fitur baru? Silakan buat laporan melalui tab **[Issues](https://github.com/Bintz-debug/BintzSRT-Release/issues)** di repositori ini.
 
 <div align="center">
   <br />
